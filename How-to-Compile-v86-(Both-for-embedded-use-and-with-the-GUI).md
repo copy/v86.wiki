@@ -1,5 +1,5 @@
 # Basic setup requirements
-* v86 can be built within a Linux environment (Such as [Ubuntu](https://www.ubuntu.com/download/desktop))
+* v86 can be built withing a Linux environment (Such as [Ubuntu](https://www.ubuntu.com/download/desktop))
 * You will need java install, for Ubuntu type `sudo apt install default-jdk`
 * Git installed on your system (You may also download the repository from GitHub as a zip and change your working directory to the extracted archive)
 
